@@ -1,5 +1,5 @@
 {
-  "_note": "Ankora: dApps checked by Infinora Labs. Only https links. tabs: name (max 20) + color #RRGGBB. Each link: name (max 40), url, note, tab. testnet list shows in testnet builds, mainnet list in mainnet builds. Made with the INP admin dApp-links page. The 4 Infinora apps are always verified inside the app.",
+  "_note": "Ankora: dApps checked by Infinora Labs. Only https links. tabs: name (max 20) + color #RRGGBB. Each link: name (max 40), url, note, tab. testnet list shows in testnet builds, mainnet list in mainnet builds. From v0.16: id + home (main or game) + hi + en put an app on the home of the browser (url empty = soon, icon = https picture, optional); older versions show it under its tab. The INP admin dApp-links page does not know these fields: edit this file by hand, or it falls back to the list inside the app.",
   "tabs": [
     {
       "name": "मुख्य ऐप",
@@ -12,24 +12,40 @@
   ],
   "testnet": [
     {
+      "id": "ankora-hub",
+      "home": "main",
+      "hi": "अंकोरा हब",
+      "en": "Ankora Hub",
       "name": "Ankora Hub · अंकोरा हब",
       "url": "https://ankora-hub.pages.dev",
       "note": "चैट, मीटिंग, फीड और आपके INP",
       "tab": "मुख्य ऐप"
     },
     {
+      "id": "gilli-danda",
+      "home": "main",
+      "hi": "गिल्ली डंडा",
+      "en": "Gilli Danda",
       "name": "Gilli Danda · गिल्ली डंडा",
       "url": "https://ankora-gilli-danda.pages.dev",
       "note": "देसी खेल",
       "tab": "मुख्य ऐप"
     },
     {
+      "id": "vastu-home",
+      "home": "main",
+      "hi": "वास्तु होम",
+      "en": "Vastu Home",
       "name": "Vastu Home · वास्तु होम",
       "url": "https://ankora-vastu-home.pages.dev",
       "note": "घर का नक़्शा, 3D में",
       "tab": "मुख्य ऐप"
     },
     {
+      "id": "proof-of-mind",
+      "home": "main",
+      "hi": "प्रूफ ऑफ माइंड",
+      "en": "Proof of Mind",
       "name": "Proof of Mind · प्रूफ ऑफ माइंड",
       "url": "https://ankora-proof-of-mind.pages.dev",
       "note": "क्विज़ और पहेली",
@@ -48,45 +64,89 @@
       "tab": "मुख्य ऐप"
     },
     {
+      "id": "gita",
+      "home": "main",
+      "hi": "गीता",
+      "en": "Gita",
+      "name": "Gita",
+      "url": ""
+    },
+    {
+      "id": "nagrama",
+      "home": "main",
+      "hi": "नागरामा",
+      "en": "Nagrama",
+      "name": "Nagrama",
+      "url": ""
+    },
+    {
+      "id": "mahakaay",
+      "home": "game",
+      "hi": "महाकाय",
+      "en": "Mahakaay",
       "name": "Mahakaay · महाकाय",
       "url": "https://ankora-mahakaay.pages.dev",
       "note": "असली पहाड़ों की चढ़ाई",
       "tab": "गेम"
     },
     {
-      "name": "Mela Daud · मेला दौड़",
-      "url": "https://ankora-mela-daud.pages.dev",
-      "note": "बैलगाड़ी से मेले तक",
-      "tab": "गेम"
-    },
-    {
-      "name": "Jhund · झुंड",
-      "url": "https://ankora-jhund.pages.dev",
-      "note": "उँगली चलाओ, झुंड साथ चलेगा",
-      "tab": "गेम"
-    },
-    {
-      "name": "Loha Raj · लौह राज",
-      "url": "https://ankora-loha-raj.pages.dev",
-      "note": "मशीनों से शहर वापस लो",
-      "tab": "गेम"
-    },
-    {
+      "id": "dhamak",
+      "home": "game",
+      "hi": "धमक",
+      "en": "Dhamak",
       "name": "Dhamak · धमक",
       "url": "https://ankora-dhamak.pages.dev",
       "note": "टैंक का 3D गेम",
       "tab": "गेम"
     },
     {
+      "id": "sarpat",
+      "home": "game",
+      "hi": "सरपट",
+      "en": "Sarpat",
       "name": "Sarpat · सरपट",
       "url": "https://ankora-sarpat.pages.dev",
       "note": "3D कार रेस",
       "tab": "गेम"
     },
     {
+      "id": "chakri",
+      "home": "game",
+      "hi": "चकरी",
+      "en": "Chakri",
       "name": "Chakri · चकरी",
       "url": "https://ankora-chakri.pages.dev",
       "note": "90 के दशक वाला उड़ान गेम",
+      "tab": "गेम"
+    },
+    {
+      "id": "loha-raj",
+      "home": "game",
+      "hi": "लौह राज",
+      "en": "Loha Raj",
+      "name": "Loha Raj · लौह राज",
+      "url": "https://ankora-loha-raj.pages.dev",
+      "note": "मशीनों से शहर वापस लो",
+      "tab": "गेम"
+    },
+    {
+      "id": "mela-daud",
+      "home": "game",
+      "hi": "मेला दौड़",
+      "en": "Mela Daud",
+      "name": "Mela Daud · मेला दौड़",
+      "url": "https://ankora-mela-daud.pages.dev",
+      "note": "बैलगाड़ी से मेले तक",
+      "tab": "गेम"
+    },
+    {
+      "id": "jhund",
+      "home": "game",
+      "hi": "झुंड",
+      "en": "Jhund",
+      "name": "Jhund · झुंड",
+      "url": "https://ankora-jhund.pages.dev",
+      "note": "उँगली चलाओ, झुंड साथ चलेगा",
       "tab": "गेम"
     }
   ],

@@ -1,6 +1,94 @@
 {
   "_note": "Ankora: dApps checked by Infinora Labs. Only https links. tabs: name (max 20) + color #RRGGBB. Each link: name (max 40), url, note, tab. testnet list shows in testnet builds, mainnet list in mainnet builds. Made with the INP admin dApp-links page. The 4 Infinora apps are always verified inside the app.",
-  "tabs": [],
-  "testnet": [],
+  "tabs": [
+    {
+      "name": "मुख्य ऐप",
+      "color": "#123A5C"
+    },
+    {
+      "name": "गेम",
+      "color": "#4A2A0C"
+    }
+  ],
+  "testnet": [
+    {
+      "name": "Ankora Hub · अंकोरा हब",
+      "url": "https://ankora-hub.pages.dev",
+      "note": "चैट, मीटिंग, फीड और आपके INP",
+      "tab": "मुख्य ऐप"
+    },
+    {
+      "name": "Gilli Danda · गिल्ली डंडा",
+      "url": "https://ankora-gilli-danda.pages.dev",
+      "note": "देसी खेल",
+      "tab": "मुख्य ऐप"
+    },
+    {
+      "name": "Vastu Home · वास्तु होम",
+      "url": "https://ankora-vastu-home.pages.dev",
+      "note": "घर का नक़्शा, 3D में",
+      "tab": "मुख्य ऐप"
+    },
+    {
+      "name": "Proof of Mind · प्रूफ ऑफ माइंड",
+      "url": "https://ankora-proof-of-mind.pages.dev",
+      "note": "क्विज़ और पहेली",
+      "tab": "मुख्य ऐप"
+    },
+    {
+      "name": "Ankora वेबसाइट",
+      "url": "https://ankora-hello.pages.dev",
+      "note": "ख़बरें, ऐप और आगे क्या",
+      "tab": "मुख्य ऐप"
+    },
+    {
+      "name": "Ankora Download",
+      "url": "https://ankora-download.pages.dev",
+      "note": "सारे ऐप के APK",
+      "tab": "मुख्य ऐप"
+    },
+    {
+      "name": "Mahakaay · महाकाय",
+      "url": "https://ankora-mahakaay.pages.dev",
+      "note": "असली पहाड़ों की चढ़ाई",
+      "tab": "गेम"
+    },
+    {
+      "name": "Mela Daud · मेला दौड़",
+      "url": "https://ankora-mela-daud.pages.dev",
+      "note": "बैलगाड़ी से मेले तक",
+      "tab": "गेम"
+    },
+    {
+      "name": "Jhund · झुंड",
+      "url": "https://ankora-jhund.pages.dev",
+      "note": "उँगली चलाओ, झुंड साथ चलेगा",
+      "tab": "गेम"
+    },
+    {
+      "name": "Loha Raj · लौह राज",
+      "url": "https://ankora-loha-raj.pages.dev",
+      "note": "मशीनों से शहर वापस लो",
+      "tab": "गेम"
+    },
+    {
+      "name": "Dhamak · धमक",
+      "url": "https://ankora-dhamak.pages.dev",
+      "note": "टैंक का 3D गेम",
+      "tab": "गेम"
+    },
+    {
+      "name": "Sarpat · सरपट",
+      "url": "https://ankora-sarpat.pages.dev",
+      "note": "3D कार रेस",
+      "tab": "गेम"
+    },
+    {
+      "name": "Chakri · चकरी",
+      "url": "https://ankora-chakri.pages.dev",
+      "note": "90 के दशक वाला उड़ान गेम",
+      "tab": "गेम"
+    }
+  ],
   "mainnet": []
 }
